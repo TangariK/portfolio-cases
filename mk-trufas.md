@@ -2,21 +2,16 @@
 
 **Live:** [mk-system.vercel.app](https://mk-system.vercel.app) · **Code:** [TangariK/MkSystem](https://github.com/TangariK/MkSystem)
 
-## Problem
+**Domain:** Confectionery/small-business SaaS
 
-Confectioneries need inventory, recipes, menu, suppliers, and role-based access in one place — not a spreadsheet stack.
+## Skills & tech in play
 
-## What I built
+- Full product surface in **Next.js + TypeScript**, from UI to backend
+- **Supabase** for auth, relational storage, and file storage in one platform
+- Role-based access control and UX (admin / manager / user seeing different surfaces)
+- Safe handling of privileged credentials — service-role access kept strictly server-side
+- Dashboarding and operational views (stock movements, recipes, suppliers) over live data
 
-Full web app for stock, recipes, cardápio, supplier management, movements, and dashboards by role (admin / manager / user).
+## What it says about how I work
 
-## Stack & decisions
-
-- **Next.js + TypeScript** for a single deployable product surface
-- **Supabase** for auth, Postgres, and storage
-- **Role-based UX** so each persona sees the right modules
-- Server-side admin client only via `SUPABASE_SERVICE_ROLE_KEY` (never in the browser)
-
-## What I'd improve next
-
-Automated tests around auth boundaries, clearer onboarding for first-time shop owners, and tighter observability on cron/alert jobs.
+A single deployable product covering an entire small-business workflow — stock, recipes, menu, and suppliers — rather than a set of disconnected scripts. Useful practice for designing role-based access properly and for keeping a multi-persona app coherent as modules grow.

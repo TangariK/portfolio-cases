@@ -2,20 +2,16 @@
 
 **Code:** [TangariK/utilities_financeiras](https://github.com/TangariK/utilities_financeiras)
 
-## Problem
+**Domain:** Personal finance & investment tracking
 
-Personal finance + investment tracking usually lives in disconnected spreadsheets. I wanted one typed app for planning, debts, and portfolio views.
+## Skills & tech in play
 
-## What I built
+- Domain modeling for financial data (recurring entries, versioned forecasts, multiple sources)
+- Relational reporting with Postgres (Neon)
+- Multi-tenant auth (JWT) applied to a personal-data context
+- Edge deployment (Cloudflare Workers) and secret handling outside the codebase
+- Analytics/reporting views built on top of typed domain data
 
-Next.js app with monthly planning (versioned forecasts), debts, investment wallet, analytics, and JWT multi-tenant auth — backed by PostgreSQL (Neon) and Cloudflare Worker deploy path.
+## What it says about how I work
 
-## Stack & decisions
-
-- Strong domain modeling (people/sources, recurring entries, versions)
-- Neon Postgres for relational reporting
-- Secrets synced to Worker only via env tooling — not committed
-
-## What I'd improve next
-
-Demo dataset + public read-only tour, and tighter import UX for bank CSVs.
+A step away from spreadsheet-driven finance tracking, replaced with a typed app that treats planning, debts, and an investment wallet as first-class, versioned data instead of static numbers. Good ground for practicing data modeling that has to stay correct over time, not just look right on day one.

@@ -1,6 +1,6 @@
 # Portfolio cases — Kauã Tangari
 
-Public write-ups of products and systems I've built. **No proprietary client code** — only architecture notes, stack choices, and outcomes.
+Public notes on products and systems I've built. **No proprietary code or client details** — just the technologies, skills, and decisions each project put to work.
 
 | Case | Domain | Stack highlights |
 |------|--------|------------------|

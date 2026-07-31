@@ -1,22 +1,23 @@
 # Production web platforms (high-level)
 
-I work at **Ether Exchange** building production TypeScript web products (APIs, frontends, admin/DEX surfaces, logging/tests).
+**Domain:** Fintech/crypto product engineering (Ether Exchange)
 
-This note stays **intentionally high-level** — no proprietary code, schemas, or infra details.
+This note stays **intentionally high-level** — no proprietary code, schemas, or infra details, just what the role involves day to day.
 
-## What this work signals
+## Skills & tech in play
 
-- Shipping and maintaining **multi-repo** product systems under real users and change volume
-- Full-stack TypeScript: API design, UI product work, admin tooling, and operational concerns (logs, tests)
-- Comfort with fintech/crypto product constraints (correctness, auditability, careful releases)
+- Full-stack TypeScript across multiple repos: API design, product UI, and admin/DEX tooling
+- Operational discipline — logging, test coverage, and careful, auditable releases
+- Working under fintech/crypto constraints, where correctness and traceability aren't optional
+- Maintaining systems with real users and a steady stream of change, not greenfield-only work
 
-## How to evaluate me
+## Where to see the rest
 
-Prefer public repos and demos:
+The public repos below hold up better as evidence than a description of internal work:
 
-1. [MkSystem](https://github.com/TangariK/MkSystem) — live SaaS
+1. [MkSystem](https://github.com/TangariK/MkSystem) — a live SaaS product
 2. [breshopping](https://github.com/TangariK/breshopping) — multi-tenant architecture
-3. [utilities_financeiras](https://github.com/TangariK/utilities_financeiras) — domain-heavy finance UI
+3. [utilities_financeiras](https://github.com/TangariK/utilities_financeiras) — domain-heavy data modeling
 4. [BackEnd-Chatbot](https://github.com/TangariK/BackEnd-Chatbot) — integrations + AI
 
-Ask me about trade-offs: tenancy, auth cookies vs localStorage, RLS vs service role, and how I structure docs for humans and AI-assisted development.
+Happy to talk through trade-offs — tenancy models, auth cookies vs. localStorage, RLS vs. service-role access, or how I structure docs for human and AI-assisted development.
